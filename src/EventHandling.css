@@ -1,0 +1,90 @@
+.container {
+    width: 150%;
+    max-width: 1200px;
+    margin-left: 100px;
+    font-family: 'Times New Roman';
+    text-align: center;
+    
+  }
+  
+  
+  form {
+    background-color: #f4f6f9;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  input {
+    width: 95%;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s ease;
+  }
+  
+  input:focus {
+    border-color: #4a90e2;
+    outline: none;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.4);
+  }
+  
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    background-color: #76aeee;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #0156aa;
+  }
+  
+  h3 {
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  
+  th {
+    background-color: #4a90e2;
+    color: white;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  td {
+    padding: 10px;
+    border: 1px solid #ddd;
+  }
+  
+  tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  
+  @media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+  
+    input,
+    button {
+        font-size: 13px;
+    }
+  }
